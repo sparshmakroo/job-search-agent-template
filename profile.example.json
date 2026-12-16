@@ -1,0 +1,16 @@
+{
+  "name": "Your Name",
+  "contact": "you@example.com | +00 00000 00000 | City",
+  "headline": "Target Role | Strength | Strength",
+  "summary": "Two plain sentences using only facts from your profile.",
+  "skills": ["Skill one", "Skill two"],
+  "experience": [
+    {
+      "title": "Job Title",
+      "company": "Company",
+      "dates": "Mon YYYY - Mon YYYY",
+      "bullets": ["Fact with a real number from your profile."]
+    }
+  ],
+  "education": ["Degree, Institution, YYYY - YYYY"]
+}
